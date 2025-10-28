@@ -1,0 +1,21 @@
+﻿@page
+@model webApp.Pages.Authentication.LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login</h2>
+
+<form method="post">
+    <div>
+        <label asp-for="Login.Email"></label>
+        <input asp-for="Login.Email" />
+        <span asp-validation-for="Login.Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Login.Password"></label>
+        <input asp-for="Login.Password" type="password" />
+        <span asp-validation-for="Login.Password" class="text-danger"></span>
+    </div>
+    <button type="submit">Login</button>
+</form>
